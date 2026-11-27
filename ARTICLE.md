@@ -272,7 +272,7 @@ pgbench -h 127.0.0.1 -p 6432 -n -S -c 50 -j 4 -T 20 benchdb       # through PgBo
 pgbench -h 127.0.0.1 -p 6432 -n -S -c 50 -j 4 -T 20 -C benchdb    # reconnect every transaction
 ```
 
-The full benchmark script, the raw pgbench output and the code behind every chart are in the companion GitHub repository.
+The full benchmark script, the raw pgbench output and the code behind every chart are all in this repository: see [`scripts/`](scripts/), [`results/`](results/) and [`config/`](config/).
 
 ---
 
