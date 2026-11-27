@@ -1,0 +1,19 @@
+$ cat /etc/pgbouncer/pgbouncer.ini
+[databases]
+benchdb = host=127.0.0.1 port=5432 dbname=benchdb
+[pgbouncer]
+listen_addr = 127.0.0.1
+listen_port = 6432
+auth_type = scram-sha-256
+auth_file = /etc/pgbouncer/userlist.txt
+pool_mode = transaction
+default_pool_size = 20
+min_pool_size = 10
+reserve_pool_size = 5
+max_client_conn = 2000
+max_db_connections = 40
+server_idle_timeout = 60
+logfile = /var/log/postgresql/pgbouncer.log
+pidfile = /var/run/postgresql/pgbouncer.pid
+admin_users = postgres
+stats_users = bench

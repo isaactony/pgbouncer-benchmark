@@ -1,0 +1,6 @@
+pgbench (17.12 (Ubuntu 17.12-1.pgdg24.04+1))
+pgbench: error: connection to server at "127.0.0.1", port 5432 failed: FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+pgbench: error: could not create connection for client 771
+pgbench: error: connection to server at "127.0.0.1", port 5432 failed: could not calculate client proof: OpenSSL failure
+pgbench: error: connection to server at "127.0.0.1", port 5432 failed: could not calculate client proof: OpenSSL failure
+pgbench: error: could not create connection for client 522

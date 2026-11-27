@@ -1,0 +1,16 @@
+$ top -b -n 1 | head -15   # during 1000-client run through PgBouncer
+top - 21:22:44 up 57 min,  3 users,  load average: 1.18, 5.72, 5.98
+Tasks: 163 total,  10 running, 153 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.4 us, 40.0 sy,  0.0 ni, 28.9 id,  0.0 wa,  0.0 hi,  6.7 si,  0.0 st 
+MiB Mem :   7941.2 total,   6513.7 free,   1418.2 used,   1091.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   6523.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  32475 root      20   0  250716  33264   9360 S 109.1   0.4   0:29.07 pgbench
+  31950 postgres  20   0   57024  29084  10436 R  54.5   0.4   0:29.38 pgbouncer
+  32483 postgres  20   0 2267544 105848 102340 R  18.2   1.3   0:00.72 postgres
+  32490 postgres  20   0 2267544 105720 102212 S  18.2   1.3   0:00.72 postgres
+  31973 postgres  20   0 2267544 271876 268368 R   9.1   3.3   0:03.51 postgres
+  31976 postgres  20   0 2267544 270608 267100 S   9.1   3.3   0:03.43 postgres
+  31982 postgres  20   0 2267544 268180 264672 R   9.1   3.3   0:03.41 postgres
+  31985 postgres  20   0 2267544 268588 265080 S   9.1   3.3   0:03.39 postgres

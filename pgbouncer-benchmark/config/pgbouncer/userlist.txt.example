@@ -1,0 +1,3 @@
+# Format: "username" "SCRAM-SHA-256$..." (copy the verifier from pg_authid.rolpassword)
+# Never commit the real file.
+"bench" "SCRAM-SHA-256$4096:<salt>$<StoredKey>:<ServerKey>"

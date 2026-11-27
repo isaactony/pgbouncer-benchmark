@@ -1,0 +1,10 @@
+$ lscpu | grep "Model name"; nproc; free -h
+Model name:                              AMD EPYC Processor (with IBPB)
+BIOS Model name:                         pc-i440fx-9.0  CPU @ 2.0GHz
+4
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       1.4Gi       6.4Gi       829Mi       1.1Gi       6.4Gi
+
+$ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       145G  3.9G  141G   3% /

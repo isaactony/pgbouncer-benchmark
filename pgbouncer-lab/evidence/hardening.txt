@@ -1,0 +1,15 @@
+$ sshd -T | grep -E "permitrootlogin|passwordauthentication"
+permitrootlogin without-password
+passwordauthentication no
+
+$ ufw status
+Status: active
+
+To                         Action      From
+--                         ------      ----
+OpenSSH                    ALLOW       Anywhere                  
+OpenSSH (v6)               ALLOW       Anywhere (v6)             
+
+$ fail2ban-client status sshd
+|  |- Total failed:	3
+   |- Total banned:	0

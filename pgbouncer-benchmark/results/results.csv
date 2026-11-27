@@ -1,0 +1,49 @@
+test,mode,clients,reconnect,run,tps,latency_ms,failed,status,backends_peak,pg_mem_mb
+T1_persistent,direct,10,0,1,27029.285173,0.370,0,ok,21,862
+T1_persistent,direct,50,0,1,23909.206255,2.091,0,ok,61,922
+T2_reconnect,direct,10,1,1,148.980058,67.123,0,ok,16,839
+T2_reconnect,direct,50,1,1,143.177600,349.217,0,ok,34,839
+T3_many_clients,direct,200,0,1,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,847
+T3_many_clients,direct,500,0,1,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,848
+T3_many_clients,direct,1000,0,1,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,849
+T1_persistent,pgbouncer,10,0,1,13081.450601,0.764,0,ok,11,853
+T1_persistent,pgbouncer,50,0,1,10990.915330,4.549,0,ok,21,871
+T2_reconnect,pgbouncer,10,1,1,228.143181,43.832,0,ok,21,873
+T2_reconnect,pgbouncer,50,1,1,215.681580,231.823,0,ok,21,874
+T3_many_clients,pgbouncer,200,0,1,10655.991299,18.769,0,ok,21,874
+T3_many_clients,pgbouncer,500,0,1,9769.897498,51.178,0,ok,21,874
+T3_many_clients,pgbouncer,1000,0,1,9173.372759,109.011,0,ok,21,874
+T1_persistent,direct,10,0,2,26093.829061,0.383,0,ok,31,890
+T1_persistent,direct,50,0,2,23274.527176,2.148,0,ok,71,952
+T2_reconnect,direct,10,1,2,150.986205,66.231,0,ok,26,869
+T2_reconnect,direct,50,1,2,142.999972,349.650,0,ok,31,845
+T3_many_clients,direct,200,0,2,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,858
+T3_many_clients,direct,500,0,2,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,858
+T3_many_clients,direct,1000,0,2,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,858
+T1_persistent,pgbouncer,10,0,2,12490.384219,0.801,0,ok,11,858
+T1_persistent,pgbouncer,50,0,2,12247.261094,4.083,0,ok,21,875
+T2_reconnect,pgbouncer,10,1,2,217.171803,46.046,0,ok,21,874
+T2_reconnect,pgbouncer,50,1,2,217.793151,229.576,0,ok,21,874
+T3_many_clients,pgbouncer,200,0,2,11136.843516,17.958,0,ok,21,875
+T3_many_clients,pgbouncer,500,0,2,10087.977480,49.564,0,ok,21,875
+T3_many_clients,pgbouncer,1000,0,2,9213.867770,108.532,0,ok,21,875
+T1_persistent,direct,10,0,3,26438.121893,0.378,0,ok,31,890
+T1_persistent,direct,50,0,3,24175.282809,2.068,0,ok,71,953
+T2_reconnect,direct,10,1,3,150.365013,66.505,0,ok,27,870
+T2_reconnect,direct,50,1,3,152.459211,327.957,0,ok,29,851
+T3_many_clients,direct,200,0,3,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,859
+T3_many_clients,direct,500,0,3,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,859
+T3_many_clients,direct,1000,0,3,0,NA,NA,error:FATAL:  remaining connection slots are reserved for roles wi,11,859
+T1_persistent,pgbouncer,10,0,3,12923.130268,0.774,0,ok,11,860
+T1_persistent,pgbouncer,50,0,3,11397.031036,4.387,0,ok,21,876
+T2_reconnect,pgbouncer,10,1,3,213.163756,46.912,0,ok,21,875
+T2_reconnect,pgbouncer,50,1,3,219.892725,227.384,0,ok,21,875
+T3_many_clients,pgbouncer,200,0,3,11030.846664,18.131,0,ok,21,876
+T3_many_clients,pgbouncer,500,0,3,9383.874869,53.283,0,ok,21,876
+T3_many_clients,pgbouncer,1000,0,3,9100.086329,109.889,0,ok,21,876
+T4_memory,direct,90,0,1,20602.113211,4.368,0,ok,90,974
+T4_memory,pgbouncer,90,0,1,11672.338229,7.711,0,ok,20,873
+T4_memory,direct,90,0,2,20818.729421,4.323,0,ok,90,973
+T4_memory,pgbouncer,90,0,2,11146.981647,8.074,0,ok,21,873
+T4_memory,direct,90,0,3,20804.437926,4.326,0,ok,90,974
+T4_memory,pgbouncer,90,0,3,10477.658459,8.590,0,ok,20,616

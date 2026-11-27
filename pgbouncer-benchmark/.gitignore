@@ -1,0 +1,12 @@
+# Secrets: never commit real credentials
+.pgpass
+userlist.txt
+*.env
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# OS
+.DS_Store

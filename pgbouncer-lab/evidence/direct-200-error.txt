@@ -1,0 +1,4 @@
+$ pgbench -h 127.0.0.1 -p 5432 -U bench -n -S -c 200 -j 4 -T 5 benchdb   # direct, 200 clients
+pgbench: error: connection to server at "127.0.0.1", port 5432 failed: FATAL:  remaining connection slots are reserved for roles with the SUPERUSER attribute
+pgbench: error: could not create connection for client 19
+pgbench: error: connection to server at "127.0.0.1", port 5432 failed: could not calculate client proof: OpenSSL failure

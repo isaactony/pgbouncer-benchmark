@@ -1,0 +1,13 @@
+pgbench (17.12 (Ubuntu 17.12-1.pgdg24.04+1))
+transaction type: <builtin: select only>
+scaling factor: 50
+query mode: simple
+number of clients: 90
+number of threads: 4
+maximum number of tries: 1
+duration: 20 s
+number of transactions actually processed: 229064
+number of failed transactions: 0 (0.000%)
+latency average = 7.711 ms
+initial connection time = 387.862 ms
+tps = 11672.338229 (without initial connection time)

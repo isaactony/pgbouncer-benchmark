@@ -1,0 +1,7 @@
+$ psql --version && pgbouncer --version
+psql (PostgreSQL) 17.12 (Ubuntu 17.12-1.pgdg24.04+1)
+PgBouncer 1.26.1
+
+$ pg_lsclusters
+Ver Cluster Port Status Owner    Data directory              Log file
+17  main    5432 online postgres /var/lib/postgresql/17/main /var/log/postgresql/postgresql-17-main.log

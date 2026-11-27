@@ -1,0 +1,9 @@
+$ pgbench ... -C -c 10   # new connection per transaction, direct
+latency average = 66.231 ms
+average connection time = 26.333 ms
+tps = 150.986205 (including reconnection times)
+
+$ pgbench ... -C -c 10   # new connection per transaction, via PgBouncer
+latency average = 46.046 ms
+average connection time = 18.357 ms
+tps = 217.171803 (including reconnection times)
