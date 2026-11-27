@@ -1,6 +1,6 @@
 # PgBouncer vs Direct PostgreSQL: A Benchmark on a €13.50 VPS
 
-Does putting PgBouncer in front of PostgreSQL actually help? This repo has everything behind the article [**"PgBouncer: Does Connection Pooling Really Help? I Measured It"**](ARTICLE.md): the benchmark scripts, server configs, raw results and the code that draws every chart.
+Does putting PgBouncer in front of PostgreSQL actually help? This repo has everything behind the article [**"PgBouncer: Does Connection Pooling Really Help? I Measured It"**](https://medium.com/@isaactonyloi-it/pgbouncer-does-connection-pooling-really-help-i-measured-it-b39b470e112e): the benchmark scripts, server configs, raw results and the code that draws every chart.
 
 ![More clients than max_connections](images/03-many-clients-tps.png)
 
@@ -37,7 +37,6 @@ Medians of 3 runs × 20 seconds, `pgbench -S` (select-only), scale 50.
 
 ```
 .
-├── ARTICLE.md                  # The full write-up
 ├── config/
 │   ├── postgresql/10-tuning.conf          # PostgreSQL settings for 8 GB RAM
 │   ├── pgbouncer/pgbouncer.ini            # PgBouncer config used in the tests
@@ -121,4 +120,4 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - **Leftover connections after a failed run.** Connections that were mid-login when pgbench crashed keep their slots until PostgreSQL's `authentication_timeout` (60 s) expires. Running Test 4 right after Test 3 made the direct 90-client run fail for that reason, so `memory-test.sh` waits for all client backends to close and stops PgBouncer during the direct runs.
 - **PgBouncer keeps idle server connections open** (`min_pool_size = 10`). Account for them when counting backends.
 - **Memory is measured as PSS** (proportional set size) summed across all `postgres` processes, sampled halfway through each run.
-- **Everything ran on one shared-CPU VPS.** pgbench, PgBouncer and PostgreSQL competed for the same 4 vCPUs, which exaggerates PgBouncer's overhead in Test 1. See *What this test doesn't tell you* in the article.
+- **Everything ran on one shared-CPU VPS.** pgbench, PgBouncer and PostgreSQL competed for the same 4 vCPUs, which exaggerates PgBouncer's overhead in Test 1. See *What this test doesn't tell you* in the [article](https://medium.com/@isaactonyloi-it/pgbouncer-does-connection-pooling-really-help-i-measured-it-b39b470e112e).
